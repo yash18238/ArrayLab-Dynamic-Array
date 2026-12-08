@@ -126,7 +126,7 @@ st.markdown(
 )
 st.write("")
 
-values = st.session_state.values
+values = st.session_state["values"]
 size = len(values)
 capacity = st.session_state.capacity
 free_slots = capacity - size
