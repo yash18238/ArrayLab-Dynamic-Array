@@ -172,7 +172,7 @@ with st.sidebar:
 
     with st.form("delete_form", clear_on_submit=True):
         st.subheader("Delete at index")
-        current_size = len(st.session_state.values)
+        current_size = len(st.session_state["values"])
         delete_index_raw = st.text_input(
             "Index to delete", value="0", key="delete_index",
             placeholder="0", disabled=(current_size == 0),
