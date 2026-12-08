@@ -48,7 +48,7 @@ def add_log(message: str):
 
 
 def insert_value(index: int, value):
-    values = st.session_state.values
+    st.session_state["values"]
     size = len(values)
     capacity = st.session_state.capacity
     if not 0 <= index <= size:
